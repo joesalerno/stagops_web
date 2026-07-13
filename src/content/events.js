@@ -1,0 +1,71 @@
+// Add, remove, or copy an event object to update the events pages.
+// Add an event here. Put its image in public/media and keep the same filename.
+export const events = [
+  {
+    slug: 'staghunt-2026',
+    title: 'Staghunt 2026',
+    date: 'APRIL 24–26',
+    location: 'Advanced Action Sports Milsim Park',
+    region: 'Granville MA',
+    image: '/media/staghunt.jpg',
+    warnorder: 'https://docs.google.com/document/d/1IZgKSKOPZ4yJDs5njwmz3eKgSksB_NLO3GYYyKZ2eN4/edit?usp=sharing',
+    description: 'A weekend military simulation event.',
+  },
+  {
+    slug: 'spring-offensive-18',
+    title: 'Spring Offensive 18',
+    date: 'MAY 29–31',
+    location: 'Advanced Action Sports Milsim Park',
+    region: 'Granville MA',
+    image: '/media/spring-offensive.jpg',
+    warnorder: 'https://docs.google.com/document/d/1ZTl6YeP5TptEcaZhISdnHp1lB1hGAwqiGnDGe2ryonU/edit?tab=t.0',
+    description: 'A weekend military simulation event.',
+  },
+  {
+    slug: 'clawhammer-8',
+    title: 'Clawhammer 8',
+    date: 'JUNE 27',
+    location: 'Harris Farm Airsoft',
+    region: 'Dayton ME',
+    image: '/media/clawhammer.jpg',
+    warnorder: 'https://docs.google.com/document/d/1AZ4xv7VSxiWnM-mb6ikUBf4GjqcrGXBwL11JK2O2R7w/edit?usp=sharing',
+    description: 'A one-day airsoft event.',
+  },
+  {
+    slug: 'midsummer-nightmare-9',
+    title: 'Midsummer Nightmare 9',
+    date: 'AUGUST 21–23',
+    location: 'Delta Action Sports',
+    region: 'Rindge NH',
+    image: '/media/midsummer-nightmare.jpg',
+    warnorder: 'https://docs.google.com/document/d/1A_E4_YLlmsF6Pbp-UchfxfMmqldSMKYeED1qvuqy-YI/edit?usp=sharing',
+    description: 'A weekend military simulation event.',
+  },
+  {
+    slug: 'autumn-justice-19',
+    title: 'Autumn Justice 19',
+    date: 'OCTOBER 16–18',
+    location: 'Advanced Action Sports Milsim Park',
+    region: 'Granville MA',
+    image: '/media/autumn-justice.jpg',
+    warnorder: 'https://www.stagops.com/upcoming-events',
+    description: 'A weekend military simulation event.',
+  },
+  {
+    slug: 'op-radiant-dawn',
+    title: 'OP Radiant Dawn',
+    date: 'NOVEMBER 21',
+    location: 'Advanced Action Sports Milsim Park',
+    region: 'Granville MA',
+    image: '/media/radiant-dawn.jpg',
+    warnorder: 'https://www.stagops.com/upcoming-events',
+    description: 'Invite only.',
+  },
+]
+
+export const navigation = [
+  { label: 'Events', to: '/events' },
+  { label: 'Event types', to: '/event-types' },
+  { label: 'Media', to: '/media' },
+  { label: 'About', to: '/about' },
+]
