@@ -10,10 +10,7 @@ const carouselImages = Object.entries(import.meta.glob('../assets/home-carousel/
 
 export default function Home() {
   const [currentSlide, setCurrentSlide] = useState(0)
-  const [outgoingSlide, setOutgoingSlide] = useState(null)
-  const [isPlaying, setIsPlaying] = useState(false)
-  const [isTransitioning, setIsTransitioning] = useState(false)
-  const [hasTransitioned, setHasTransitioned] = useState(false)
+  const [previousSlide, setPreviousSlide] = useState(null)
   const [loadedImages, setLoadedImages] = useState(() => new Set())
 
   useEffect(() => {
@@ -29,34 +26,21 @@ export default function Home() {
 
   const showSlide = useCallback((slide) => {
     const nextSlide = (slide + carouselImages.length) % carouselImages.length
-    if (isTransitioning || !loadedImages.has(carouselImages[nextSlide])) return
+    if (!loadedImages.has(carouselImages[nextSlide])) return
 
-    setOutgoingSlide(currentSlide)
+    setPreviousSlide(currentSlide)
     setCurrentSlide(nextSlide)
-    setHasTransitioned(true)
-    setIsTransitioning(true)
-  }, [currentSlide, isTransitioning, loadedImages])
+  }, [currentSlide, loadedImages])
 
   useEffect(() => {
-    if (!isPlaying || carouselImages.length < 2) return undefined
+    if (carouselImages.length < 2) return undefined
 
     const timer = window.setInterval(() => {
       showSlide(currentSlide + 1)
     }, 5000)
 
     return () => window.clearInterval(timer)
-  }, [currentSlide, isPlaying, showSlide])
-
-  useEffect(() => {
-    if (!isTransitioning) return undefined
-
-    const timer = window.setTimeout(() => {
-      setOutgoingSlide(null)
-      setIsTransitioning(false)
-    }, 550)
-
-    return () => window.clearTimeout(timer)
-  }, [isTransitioning])
+  }, [currentSlide, showSlide])
 
   const image = carouselImages[currentSlide]
 
@@ -64,16 +48,13 @@ export default function Home() {
     <section className="home-media">
       <div className="home-carousel" aria-label="STAGOPS event photos">
         <div className="home-carousel-stage">
-          {outgoingSlide !== null && <img className="carousel-image is-leaving" src={carouselImages[outgoingSlide]} alt="" />}
-          {image && <img key={currentSlide} className={`carousel-image is-current${hasTransitioned ? ' is-entering' : ''}`} src={image} alt={`STAGOPS event, slide ${currentSlide + 1}`} onLoad={() => setLoadedImages((loaded) => loaded.has(image) ? loaded : new Set(loaded).add(image))} />}
+          {previousSlide !== null && previousSlide !== currentSlide && <img className="carousel-image is-previous" src={carouselImages[previousSlide]} alt="" aria-hidden="true" />}
+          {image && <img key={currentSlide} className="carousel-image is-current" src={image} alt={`STAGOPS event, slide ${currentSlide + 1}`} onLoad={() => setLoadedImages((loaded) => loaded.has(image) ? loaded : new Set(loaded).add(image))} />}
           {carouselImages.length > 1 && <>
             <button className="carousel-arrow previous" type="button" aria-label="Previous Slide" onClick={() => showSlide(currentSlide - 1)}>&lsaquo;</button>
             <button className="carousel-arrow next" type="button" aria-label="Next Slide" onClick={() => showSlide(currentSlide + 1)}>&rsaquo;</button>
           </>}
         </div>
-        {carouselImages.length > 1 && <button className="carousel-play" type="button" onClick={() => setIsPlaying((playing) => !playing)} aria-label={isPlaying ? 'Pause' : 'Play'}>
-          {isPlaying ? 'Pause' : 'Play'}
-        </button>}
       </div>
     </section>
 

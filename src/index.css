@@ -12,12 +12,11 @@ header { position: relative; display: flex; min-height: 120px; padding: 42px 6vw
 .menu-button i { display: block; width: 54px; height: 2px; margin: 9px 0; background: #fff; transition: transform .2s ease, background .2s ease; }
 main { max-width: 960px; margin: auto; }
 .home-media { padding: 0 6vw; margin-top: 0; background: #37383a; }
-.home-carousel { position: relative; width: 100%; }
-.home-carousel-stage { position: relative; aspect-ratio: 1 / 1.03; overflow: hidden; background: #37383a; }
-.carousel-image { position: absolute; inset: 0; display: block; width: 100%; height: 100%; pointer-events: none; object-fit: contain; }
-.carousel-image.is-current { z-index: 1; }
-.carousel-image.is-entering { animation: carousel-fade-in .55s ease-in-out both; }
-.carousel-image.is-leaving { z-index: 2; animation: carousel-fade-out .55s ease-in-out both; }
+.home-carousel { position: relative; height: 50vh; width: 100%; }
+.home-carousel-stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #37383a; }
+.carousel-image { position: absolute; inset: 0; display: block; width: 100%; height: 100%; pointer-events: none; object-fit: contain; animation: carousel-image-in .45s ease-out both; }
+.carousel-image.is-previous { z-index: 1; }
+.carousel-image.is-current { z-index: 2; }
 .carousel-arrow { position: absolute; z-index: 3; top: 50%; display: grid; place-items: center; width: 42px; height: 56px; padding: 0; transform: translateY(-50%); background: rgba(55, 56, 58, .58); color: #fff; font-size: 43px; font-weight: 200; line-height: 1; }
 .carousel-arrow:hover, .carousel-arrow:focus-visible { background: rgba(55, 56, 58, .82); }
 .carousel-arrow.previous { left: 30px; }
@@ -50,11 +49,10 @@ footer { padding: 42px 6vw 25px; background: #37383a; color: #fff; text-align: c
 .signup p { width: 100%; margin: 0 0 8px; }
 .signup input { width: 270px; background: transparent; border-color: #aaa; color: #fff; }
 footer small { display: block; color: #bbb; font-size: 11px; }
-@media (max-width: 800px) { header { min-height: 275px; display: block; padding-top: 60px; } .desktop-menu { display: none; } header.menu-open { position: relative; z-index: 10; color: #111; animation: header-fade-in .35s ease-out both; } header.menu-open::before { content: ''; position: fixed; z-index: -1; inset: 0; background: #fff; animation: menu-fade-in .35s ease-out both; } .menu-open .logo { position: relative; z-index: 3; color: #111; } .menu-open .menu-button i { margin: 0; background: #111; } .menu-open .menu-button i:first-child { transform: translateY(1px) rotate(45deg); } .menu-open .menu-button i:last-child { transform: translateY(-1px) rotate(-45deg); } .menu { position: fixed; z-index: 1; inset: 0; display: grid; align-content: start; justify-items: center; gap: 31px; height: 100%; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 169px 20px 60px; color: #111; font-size: 34px; font-weight: 400; line-height: 1; text-align: center; } .menu a { color: #111; text-decoration: none; opacity: 0; animation: menu-item-in .42s cubic-bezier(.22, .61, .36, 1) .12s both; } .type { grid-template-columns: 1fr; gap: 15px; } .home-media { padding: 0; } .carousel-arrow.previous { left: 30px; } .carousel-arrow.next { right: 30px; } .home-copy, .page { padding-left: 8vw; padding-right: 8vw; } }
+@media (max-width: 800px) { header { min-height: 275px; display: block; padding-top: 60px; } .desktop-menu { display: none; } header.menu-open { position: relative; z-index: 10; color: #111; animation: header-fade-in .35s ease-out both; } header.menu-open::before { content: ''; position: fixed; z-index: -1; inset: 0; background: #fff; animation: menu-fade-in .35s ease-out both; } .menu-open .logo { position: relative; z-index: 3; color: #111; } .menu-open .menu-button i { margin: 0; background: #111; } .menu-open .menu-button i:first-child { transform: translateY(1px) rotate(45deg); } .menu-open .menu-button i:last-child { transform: translateY(-1px) rotate(-45deg); } .menu { position: fixed; z-index: 1; inset: 0; display: grid; align-content: start; justify-items: center; gap: 31px; height: 100%; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 169px 20px 60px; color: #111; font-size: 34px; font-weight: 400; line-height: 1; text-align: center; } .menu a { color: #111; text-decoration: none; opacity: 0; animation: menu-item-in .42s cubic-bezier(.22, .61, .36, 1) .12s both; } .type { grid-template-columns: 1fr; gap: 15px; } .home-media { padding: 0; } .home-carousel { height: 100vh; } .carousel-arrow.previous { left: 30px; } .carousel-arrow.next { right: 30px; } .home-copy, .page { padding-left: 8vw; padding-right: 8vw; } }
 @media (min-width: 801px) { .menu-button, .menu { display: none; } }
 @keyframes menu-fade-in { from { background: rgba(255, 255, 255, 0); } to { background: #fff; } }
 @keyframes header-fade-in { from { background: #37383a; } to { background: #fff; } }
 @keyframes menu-item-in { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
-@keyframes carousel-fade-in { from { opacity: 0; } to { opacity: 1; } }
-@keyframes carousel-fade-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes carousel-image-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { header.menu-open, .menu a, .carousel-image { animation: none; } .menu a { opacity: 1; } }
