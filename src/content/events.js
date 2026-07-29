@@ -4,7 +4,7 @@ export const events = [
   {
     slug: 'staghunt-2026',
     title: 'Staghunt 2026',
-    date: 'APRIL 24–26',
+    date: 'APRIL 24-26',
     location: 'Advanced Action Sports Milsim Park',
     region: 'Granville MA',
     image: '/media/staghunt.jpg',
@@ -14,7 +14,7 @@ export const events = [
   {
     slug: 'spring-offensive-18',
     title: 'Spring Offensive 18',
-    date: 'MAY 29–31',
+    date: 'MAY 29-31',
     location: 'Advanced Action Sports Milsim Park',
     region: 'Granville MA',
     image: '/media/spring-offensive.jpg',
@@ -34,7 +34,7 @@ export const events = [
   {
     slug: 'midsummer-nightmare-9',
     title: 'Midsummer Nightmare 9',
-    date: 'AUGUST 21–23',
+    date: 'AUGUST 21-23',
     location: 'Delta Action Sports',
     region: 'Rindge NH',
     image: '/media/midsummer-nightmare.jpg',
@@ -44,11 +44,11 @@ export const events = [
   {
     slug: 'autumn-justice-19',
     title: 'Autumn Justice 19',
-    date: 'OCTOBER 16–18',
+    date: 'OCTOBER 16-18',
     location: 'Advanced Action Sports Milsim Park',
     region: 'Granville MA',
     image: '/media/autumn-justice.jpg',
-    warnorder: 'https://www.stagops.com/upcoming-events',
+    warnorder: 'https://docs.google.com/document/d/1pvU9JKoifj7tGCws7ycTFOzjLwFxqJkhfzSmPuKQiZQ/edit?usp=sharing',
     description: 'A weekend military simulation event.',
   },
   {
@@ -58,7 +58,7 @@ export const events = [
     location: 'Advanced Action Sports Milsim Park',
     region: 'Granville MA',
     image: '/media/radiant-dawn.jpg',
-    warnorder: 'https://www.stagops.com/upcoming-events',
+    warnorder: '',
     description: 'Invite only.',
   },
 ]

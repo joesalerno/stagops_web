@@ -1,18 +1,17 @@
+import { Link } from 'react-router-dom'
 import { Page } from '../site'
+import { loreSections } from '../content/lore'
+
+function LoreEntries({ entries }) {
+  return <div className="lore-links">{entries.map(({ title, slug }) => <Link key={slug} to={`/lore/${slug}`}>{title}</Link>)}</div>
+}
 
 export default function Lore() {
-  return <Page title="WANKAPEDIA - STAGOVERSE LORE">
-    <h2>ANTLERS
-    </h2>
-    <h2>AOs
-    </h2>
-    <p>AL-MADAV / AMSHIR · AZERMENAJAN · BAGRITZNIA · HAMBATU · KULAU · PATACAMA / RIFTLANDS · QARZIM · SAN PETHEO · UBEZBEKISTAN
-    </p>
-    <h2>FACTIONS (Player)
-    </h2>
-    <p>Atlas Security Partners · Battle Group: TIGER · Coalition Forces · ESOE · GRU · JTF: COUGAR · JTF: DRAGONFLY · JTF: HOPLITE · JTF: LANTERN · JTF: MANTICORE
-    </p>
-    <h2>FACTIONS (Role Players)
-    </h2>
+  return <Page title="WANKAPEDIA- STAGOVERSE LORE" light>
+    <p className="lore-intro"><em>(Click for insignia, background, &amp; history)</em></p>
+    <div className="lore-sections">{loreSections.map(({ title, entries }) => <section className="lore-section" key={title}>
+      <h2>{title}</h2>
+      <LoreEntries entries={entries} />
+    </section>)}</div>
   </Page>
 }

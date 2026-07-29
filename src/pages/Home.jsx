@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
 import { events } from '../content/events'
-import { Signup } from '../site'
 
 const carouselImages = Object.entries(import.meta.glob('../assets/home-carousel/*.{jpg,jpeg,png,webp,gif}', {
   eager: true,
@@ -65,7 +64,6 @@ export default function Home() {
         <strong>{event.title}
         </strong> - {event.date} - {event.location}, {event.region}
       </p>)}
-      <Signup />
     </section>
 
   </main>

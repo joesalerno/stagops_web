@@ -13,10 +13,10 @@ export function Header() {
     return () => document.body.classList.remove('menu-is-open')
   }, [open])
   const menuItems = siteLinks.map(([label, href]) => href.startsWith('/') ? <Link key={label} to={href} onClick={() => setOpen(false)}>{label}</Link> : <a key={label} href={href} target="_blank" rel="noreferrer">{label}</a>)
-  return <header className={open ? 'menu-open' : ''}><Link className="logo" to="/">STAGOPS</Link><nav className="desktop-menu">{menuItems}</nav><button className="menu-button" onClick={() => setOpen(!open)} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}><i /><i /></button>{open && <nav className="menu">{menuItems}<SocialLinks /></nav>}</header>
+  return <header className={open ? 'menu-open' : ''}><Link className="logo" to="/">STAGOPS</Link><nav className="desktop-menu">{menuItems}</nav><div className="header-social"><SocialLinks /></div><button className="menu-button" onClick={() => setOpen(!open)} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}><i /><i /></button>{open && <nav className="menu">{menuItems}<SocialLinks /></nav>}</header>
 }
 
 export function Signup() { return <form className="signup" onSubmit={(event) => event.preventDefault()}><p>Sign up to receive news and updates.</p><input aria-label="Email Address" type="email" placeholder="Email Address" required /><button type="submit">Sign Up</button></form> }
-export function Footer() { return <footer><SocialLinks /><Signup /><small>Made with <a href="https://www.squarespace.com/">Squarespace</a></small></footer> }
+export function Footer() { return <footer><SocialLinks /><Signup /><small>Copyright © 2026 STAGOPS. All rights reserved.</small></footer> }
 export function Layout({ children }) { return <><Header />{children}<Footer /></> }
 export function Page({ title, children, light = false }) { return <main className={`page ${light ? 'page-light' : ''}`}><h1>{title}</h1>{children}</main> }
