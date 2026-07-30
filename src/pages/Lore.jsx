@@ -3,7 +3,7 @@ import { Page } from '../site'
 import { loreSections } from '../content/lore'
 
 function LoreEntries({ entries }) {
-  return <div className="lore-links">{entries.map(({ title, slug }) => <Link key={slug} to={`/lore/${slug}`}>{title}</Link>)}</div>
+  return <div className="lore-links">{entries.filter((entry) => entry.published !== false).map(({ title, slug }) => <Link key={slug} to={slug === 'antlers-gallery' ? '/antlers/gallery' : `/${slug}`}>{title}</Link>)}</div>
 }
 
 export default function Lore() {

@@ -20,7 +20,7 @@ export const loreSections = [
       { title: 'AZERMENAJAN (UBG- BOURNE)', slug: 'azerm' },
       { title: 'BAGRITZNIA (TOLCOM)', slug: 'ao-bagritznia' },
       { title: 'HAMBATU (HMSC-VT/Liberty Canyon)', slug: 'ao-hambatu' },
-      { title: 'KULAU (Greater & Lesser)', slug: 'ao-kulau' },
+      { title: 'KULAU (Greater & Lesser)', slug: 'ao-kulau', published: false },
       { title: 'PATACAMA/RIFTLANDS (UBG-BOURNE)', slug: 'aopata' },
       { title: 'QARZIM (HARRIS/COLES)', slug: 'aoqarzim' },
       { title: 'SAN PETHEO (Harris Farm Airsoft)', slug: 'aosp' },
@@ -41,7 +41,7 @@ export const loreSections = [
       { title: 'JTF: HOPLITE', slug: 'plfct-jtfhoplite' },
       { title: 'JTF: LANTERN', slug: 'plfct-lantern' },
       { title: 'JTF: MANTICORE', slug: 'plfct-jtfmanticore' },
-      { title: 'JTF: PANTHER', slug: 'plfct-jtfpanther' },
+      { title: 'JTF: PANTHER', slug: 'plfct-jtfpanther', published: false },
       { title: 'JTF: SHEPHERD', slug: 'plfct-jtfshepherd' },
       { title: 'JTF: WARLOCK', slug: 'plfct-jtfwarlock' },
       { title: 'MAORNO Revolutionary Front (MRF; "LOS VIBOROS")', slug: 'plfct-mlf' },
@@ -64,13 +64,13 @@ export const loreSections = [
       { title: 'ESOE/ESO', slug: 'rtfct-esoeeso' },
       { title: 'Fallen, The (The Dhampyr, and the Damned)', slug: 'rtfct-fallencycle' },
       { title: 'H.A.R.M.', slug: 'rtfct-harm' },
-      { title: 'ISA- STORMBREAKER', slug: 'rtfct-isastormbreaker' },
+      { title: 'ISA- STORMBREAKER', slug: 'rtfct-isastormbreaker', published: false },
       { title: 'J.A.B.R.O.N.I.', slug: 'rtfct-jabroni' },
       { title: 'Los Panteros Cartel (LPC)', slug: 'rtfct-lpc' },
       { title: 'Riftlanders, Der', slug: 'rtfct-cg1' },
       { title: 'SHADOW LORDS', slug: 'rtfct-shadowlords' },
       { title: 'Sons of the Lance', slug: 'rtfct-sotl' },
-      { title: 'TALONS, The (SPNG Military Junta)', slug: 'rtfct-talons' },
+      { title: 'TALONS, The (SPNG Military Junta)', slug: 'rtfct-talons', published: false },
       { title: 'Ubezbekistani Tribals', slug: 'rtfct-ubztrbls' },
       { title: 'UNITED NATIONS; Various Units', slug: 'rtfct-un-1' },
       { title: 'WU-JEN/YOUXIA INTL LTD', slug: 'rpf-wujen' },
@@ -79,10 +79,11 @@ export const loreSections = [
   },
 ]
 
-export const loreEntries = loreSections.flatMap(({ title: section, image, entries }) => entries.map((entry) => ({
+export const loreEntries = loreSections.flatMap(({ title: section, image, entries }) => entries.filter((entry) => entry.published !== false).map((entry) => ({
   ...entry,
   section,
   image,
   images: loreMedia[entry.slug] || [image],
-  paragraphs: entry.paragraphs || [`${entry.title} is part of the STAGOVERSE ${section.toLowerCase()} archive. This entry records its place in the world, its insignia, and its history.`],
+  paragraphs: entry.paragraphs || [],
+  sourcePath: entry.slug === 'antlers-gallery' ? '/antlers/gallery' : `/${entry.slug}`,
 })))
