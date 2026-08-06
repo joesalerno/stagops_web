@@ -61,8 +61,8 @@ export default function Home() {
     <section className="home-media">
       <div className="home-carousel" aria-label="STAGOPS event photos">
         <div className="home-carousel-stage">
-          {previousSlide !== null && <img className="carousel-image is-previous" src={slideImages[previousSlide]} alt="" aria-hidden="true" />}
-          {image && <img className="carousel-image is-current" src={image} alt={`STAGOPS event, slide ${currentImageIndex + 1}`} />}
+          {previousSlide !== null && <img key={`previous-${previousSlide}`} className="carousel-image is-previous" src={slideImages[previousSlide]} alt="" aria-hidden="true" />}
+          {image && <img key={`current-${currentImageIndex}`} className="carousel-image is-current" src={image} alt={`STAGOPS event, slide ${currentImageIndex + 1}`} />}
           {slideImages.length > 1 && <>
             <button className="carousel-arrow previous" type="button" aria-label="Previous Slide" onClick={() => showSlide(currentImageIndex - 1)}>&lsaquo;</button>
             <button className="carousel-arrow next" type="button" aria-label="Next Slide" onClick={() => showSlide(currentImageIndex + 1)}>&rsaquo;</button>
