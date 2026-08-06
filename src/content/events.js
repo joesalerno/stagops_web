@@ -54,7 +54,7 @@ export const events = [
   {
     slug: 'op-radiant-dawn',
     title: 'OP Radiant Dawn',
-    date: 'NOVEMBER 21',
+    date: 'November 21',
     location: 'Advanced Action Sports Milsim Park',
     region: 'Granville MA',
     image: '',

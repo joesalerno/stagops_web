@@ -1,14 +1,16 @@
 import { Link } from 'react-router-dom'
+import { useTinaCollection } from '../content/tina'
 import { Page } from '../site'
 import { pastEventImages, pastEvents } from '../content/pastEvents'
+import { pastEventContent } from '../content/pastEventContent'
 
 export default function Media() {
-  return <Page title="Click the patches below for past event details">
-    <div className="media-list">
-      {pastEvents.map(({ slug, title }) => <Link className="media-event" key={slug} to={`/media/${slug}`}>
-        {pastEventImages[slug] && <img src={pastEventImages[slug]} alt="" loading="lazy" />}
-        <span>{title}</span>
+  const archiveEvents = useTinaCollection('pastEvent', pastEvents)
+  const events = <div className="media-list">
+      {archiveEvents.map((event) => <Link className="media-event" key={event.slug} to={`/media/${event.slug}`}>
+        {(event.images?.[0] || pastEventImages[event.slug] || pastEventContent[event.slug]?.images?.[0]) && <img src={event.images?.[0] || pastEventImages[event.slug] || pastEventContent[event.slug].images[0]} alt="" loading="lazy" />}
+        <span>{event.title}</span>
       </Link>)}
     </div>
-  </Page>
+  return <Page contentPath="media.md" title="Click the patches below for past event details" light after={events} />
 }

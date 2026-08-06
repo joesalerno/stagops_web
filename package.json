@@ -4,15 +4,18 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "tinacms dev -c \"vite\"",
+    "build": "tinacms build --local --noTelemetry --skip-cloud-checks && vite build",
+    "tina:build": "tinacms build --local --noTelemetry --skip-cloud-checks",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@tinacms/cli": "^2.5.6",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-router-dom": "^7.18.1"
+    "react-router-dom": "^7.18.1",
+    "tinacms": "^3.11.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

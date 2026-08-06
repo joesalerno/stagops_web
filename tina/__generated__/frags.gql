@@ -1,0 +1,64 @@
+fragment PageParts on Page {
+  __typename
+  title
+  theme
+  slides
+  videoUrl
+  videoPoster
+  body
+}
+
+fragment EventParts on Event {
+  __typename
+  title
+  date
+  location
+  region
+  warnorder
+  image
+  inviteOnly
+  description
+}
+
+fragment EventTypeParts on EventType {
+  __typename
+  title
+  image
+  body
+}
+
+fragment PastEventParts on PastEvent {
+  __typename
+  title
+  heading
+  images
+  resources {
+    __typename
+    label
+    href
+  }
+  body
+}
+
+fragment LoreEntryParts on LoreEntry {
+  __typename
+  title
+  section
+  published
+  images
+  sourcePath
+  body
+}
+
+fragment SiteParts on Site {
+  __typename
+  logo
+  copyright
+  facebook
+  instagram
+  links {
+    __typename
+    label
+    href
+  }
+}

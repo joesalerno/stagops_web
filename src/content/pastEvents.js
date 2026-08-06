@@ -64,6 +64,22 @@ export const pastEvents = [
 ]
 
 export const pastEventImages = {
+  'msnm8-savage-luau': 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/d81b93ad-ea4e-4ea0-9e37-f987ae9c2ab4/2025-08-02+10.48.11.jpg',
+  ch7: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/c1400b17-8bc3-4087-87f2-d5e30d0e5de8/2025-06-28+08.45.58.jpg',
+  aj17: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1730062162688-BNCQHFRRUOAC89KMJRIQ/2024-10-19+07.32.29.jpg',
+  msn7: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1730066522433-A18M4RZFAT0SQ4LJXGDJ/2024-10-19+07.32.15.jpg',
+  'clawhammer-6-the-conquistadors-sword': 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1719966137729-K6EHLN9WCFJ6A42DK6NT/clawhammer+6.jpg',
+  'spring-offensive-16-sins-of-the-fathers': 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1717243884600-G19LBCA0XBC0RIBBBIP9/2024-05-25+11.00.30.jpg',
+  opscapegoatt1: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1700095865674-FGSUU984PB4LIN3ZSMQM/scapegoat.jpg',
+  aj16low: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1700094500599-F9LBUW2TF2E32E41V46J/2023-10-22+16.07.55.jpg',
+  msnm6: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1693866581827-V7XY1M33EBNJFZPANI0Q/msnm6+for+IG.jpg',
+  ch5: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1688228794051-MHQADTEIMM5JO39XLHBJ/ch5+for+site.jpg',
+  'spring-offensive-15': 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1685290948028-G21UUQ6KXCGU4KW34F51/so15+for+IG.jpg',
+  'autumn-justice-15-holy-wars': 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1665869701478-AAWECDXJ7SB0UHB7ZY9E/aj15+small.jpg',
+  'spring-offensive-14': 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1653873873348-O1WLUFHI9OHAIXWE0I0D/274262135_643381870209182_1079539643828657651_n.png',
+  'svqe-so12-aj13-and-october-surprise': 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1615668938451-9ZHVWRNM50M87197VFZP/2021-03-08+06.51.04.jpg',
+  msnm3: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1615668555875-YWBNH7P5PMDZAQGMWCJN/2021-03-08+06.45.46.jpg',
+  squhu2: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1614314255085-QUCG5DGOXYS5YBO717UJ/101_0858.JPG',
   aj11: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/943a9860-4def-445f-9b9f-44ce9081eab7/2018-09-04+07.18.32.jpg?format=1000w',
   aj12: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/2986dcf8-4f03-4662-b77f-a096b15828a9/2019-10-13+12.52.21.jpg?format=1000w',
   aj14: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/cff99036-4bb2-4a88-a512-9ecfdc152cce/247153235_576536133635260_8755984343438604612_n.jpg?format=1000w',

@@ -1,7 +1,7 @@
 import { Page } from '../site'
 
 export default function Sponsors() {
-  return <Page title="PARTNERS">
+  return <Page contentPath="sponsors.md" title="PARTNERS">
     <p>
       <a href="https://highpowerairsoft.com/" target="_blank" rel="noreferrer"><strong>High Power Airsoft</strong></a> provides Chrono BBs, raffle prizes, and innovative projects.
     </p>
