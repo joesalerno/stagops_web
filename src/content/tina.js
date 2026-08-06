@@ -48,7 +48,7 @@ export function useTinaCollection(collection, fallback) {
           ...document,
           slug: document.slug || document._sys?.basename,
         })).sort((first, second) => (fallbackOrder.get(first.slug) ?? fallbackRef.current.length) - (fallbackOrder.get(second.slug) ?? fallbackRef.current.length))
-        if (active && nextDocuments) setDocuments(nextDocuments)
+        if (active && nextDocuments?.length) setDocuments(nextDocuments)
       })
       .catch(() => {})
 

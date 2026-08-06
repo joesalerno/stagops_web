@@ -7,13 +7,13 @@
     { "label": "RULES", "href": "https://docs.google.com/document/d/1cPRinldLOBYBxxmg5beRl43Jalco0vGTncYZW9xDaE0" },
     { "label": "WARNORDERS", "href": "/upcoming-events" },
     { "label": "DISCORD", "href": "https://discord.gg/XXJpNG5vND" },
-    { "label": "SWAGOPS", "href": "https://stagops.myshopify.com/collections/all" },
-    { "label": "EVENT TYPES", "href": "/eventypes" },
+    { "label": "SWAGOPS", "href": "https://stagops.myshopify.com/collections/all?filter.v.price.gte=&filter.v.price.lte=&sort_by=created-descending" },
+    { "label": "Event Types", "href": "/eventypes" },
     { "label": "PAST EVENTS", "href": "/media" },
     { "label": "LORE", "href": "/loremenu" },
     { "label": "PARTNERS", "href": "/sponsors" },
     { "label": "ABOUT", "href": "/about" },
-    { "label": "AAR / FEEDBACK", "href": "https://forms.gle/mMmiAHxaEEJ5Xoe38" },
-    { "label": "CONTACT US", "href": "/contact" }
+    { "label": "AAR/FEEDBACK", "href": "https://forms.gle/mMmiAHxaEEJ5Xoe38" },
+    { "label": "Contact Us", "href": "/contact" }
   ]
 }

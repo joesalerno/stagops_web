@@ -1,7 +1,17 @@
 ---
-title: "SHADOW LORDS"
+title: "THE SHADOW LORDS OF SAN PETHEO"
 section: "FACTIONS (Role Players)"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/273c52b9-a28a-4dee-8c0f-4a4ec05efb19/290676062_5183620151715712_8048588020551396224_n.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/9f7a9f1f-cfbd-4f25-ac80-5b0e058a917a/356830468_585575767054085_6735196239203731369_n.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/b9678791-d570-4d4c-a833-a1578bad410b/2021-06-26+11.54.14.jpg"]
+images: ["/media/lore/rtfct-shadowlords/290676062_5183620151715712_8048588020551396224_n.jpg","/media/lore/rtfct-shadowlords/356830468_585575767054085_6735196239203731369_n.jpg","/media/lore/rtfct-shadowlords/2021-06-26+11.54.14.jpg"]
 sourcePath: "/rtfct-shadowlords"
 ---
+
+SHADOW LORDS-
+
+The SHADOW LORDS are a secretive group of acolytes and priests of the old religion that San Petheon natives practiced prior to European contact.
+
+The SHADOW LORDS see themselves as the true guardians of the ancient San Petheon ways and though they are not political, they wield tremendous influence among the Rebels, Federal troops, and citizens of San Petheo. Their personal identification remains unknown.
+
+Their insignia remains unclear. They have no known flag or motto.
+
+If encountered, they tend to hide their identity with tribal masquerade.

@@ -1,7 +1,10 @@
 ---
-title: "Los Panteros Cartel (LPC)"
+title: "LOS PANTEROS CARTEL (LPC)"
 section: "FACTIONS (Role Players)"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/aee24e10-8ee4-4ac1-a5a6-7b12fd8b8e41/ch6+desat+1.png"]
+images: ["/media/lore/rtfct-lpc/ch6+desat+1.png"]
 sourcePath: "/rtfct-lpc"
 ---
+
+2024- San Petheo, Granja Province-
+Dom Empenada takes control of the LOS PANTEROS CARTEL (LPC) and attempts to force a peace under his command by bribing, assassinating, intimidating, and otherwise influencing both the Los Voboros (MRF Rebels) and Los Griffones (SPNG Federales) factions.

@@ -1,7 +1,23 @@
 ---
-title: "Antler Gallery"
+title: "Awards and Insignia-"
 section: "ANTLERS"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/2eaa3280-c435-45e9-9231-1e50f2507128/green+antler.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/9691f013-1139-4d21-bbe4-a012487bdef7/silver+antlers.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/e31d6cf4-79f4-4ea0-8033-cbb3d6f3b771/golden+antler.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/d4b78af2-ce81-4083-8f15-dcfbc750bc79/feather+antler.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/069a62ad-45e6-40e4-ad57-e0f9cc1f36a0/CASTLE+ANTLER.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/dde02a16-1cee-43b2-811c-eef0818f8dc1/compass+antler.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/7c0ab4e7-8028-4602-937c-ce207fc41c47/dagger+antlers.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/fdb52f60-b314-40ac-a303-555deef2ba52/sfdl+antler.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/d0eec26d-e818-415d-9695-e28dc66fcd93/ffffr+antler.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/909b33b5-da2a-4f3a-924e-68b97d2e4f22/nlnp+antlers.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/0a9c5acf-fd1c-4f00-afff-e7e9e49bb3d5/378851351_627363309541997_2090371551587393991_n.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/5f8a106d-c5fe-468b-bbe7-c915ed039ba3/2024-12-10+15.13.37.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/376739af-ed86-4847-9fb6-251ffdc0dd4c/2024-12-10+15.13.51.jpg"]
+images: ["/media/lore/antlers-gallery/green+antler.jpg","/media/lore/antlers-gallery/silver+antlers.jpg","/media/lore/antlers-gallery/golden+antler.jpg","/media/lore/antlers-gallery/feather+antler.jpg","/media/lore/antlers-gallery/CASTLE+ANTLER.jpg","/media/lore/antlers-gallery/compass+antler.jpg","/media/lore/antlers-gallery/dagger+antlers.jpg","/media/lore/antlers-gallery/sfdl+antler.jpg","/media/lore/antlers-gallery/ffffr+antler.jpg","/media/lore/antlers-gallery/nlnp+antlers.jpg","/media/lore/antlers-gallery/378851351_627363309541997_2090371551587393991_n.jpg","/media/lore/antlers-gallery/2024-12-10+15.13.37.jpg","/media/lore/antlers-gallery/2024-12-10+15.13.51.jpg"]
 sourcePath: "/antlers/gallery"
 ---
+
+(Scroll down for images) STAGOPS uses “Antler” patches to promote sportsmanship, camaraderie, and communicate among strangers, who has “been there and done that” for others to learn from. As a small company, we offset the cost of most of these awards by selling them only at certain events. Others we or faction cadre may gift in a recognition ceremony as the situation dictates, typically prior to the final formation raffle. See below for more info.
+
+GREEN ANTLERS- Award, Individual-outstanding young/new player
+SILVER ANTLERS- Award, Unit- completion of a specifically difficult mission
+GOLD ANTLERS- Award, Individual- MVP award from cadre
+CHESS- Available for sale only at Strategic events
+COMPASS- Available for sale only at FIELDEX events
+FEATHER- Available for sale only at TRAINING events
+DAGGER- Available for sale only at TIER 1 events
+SFDL- Available for sale only at Training level 1 events
+FFFFR- Available for sale only at Training level 2 events
+NLNP- Available for sale only at Night Training events
+TRIDENT- Available for sale only at Events featuring waterborne missions
+HARD HAT- Award, Individual- completion of an AO improvement during or prior to a STAGOPS event
+WHEEL- CV crew- Award, Individual, Combat Vehicle crewman or operator

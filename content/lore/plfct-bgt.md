@@ -1,7 +1,14 @@
 ---
-title: "Battle Group: TIGER"
+title: "Battlegroup: TIGER"
 section: "FACTIONS (Player)"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/da39f76d-9910-40e2-b8a3-c341712e7f5d/bgt+instaflag.jpg"]
+images: ["/media/lore/plfct-bgt/bgt+instaflag.jpg"]
 sourcePath: "/plfct-bgt"
 ---
+
+A NATO-lead multi-national professional military force wearing Green uniforms and using the BG:T insignia.
+Years Active- 2017-2020
+Campaigns- Azermenajan (Spring Offensive 9-Autumn Justice 12)
+Bagritznia- “Seasonal Violence: Quarantine Edition”
+Notable Commanders-
+Founder- Derek “STEEL TIGER” Chase

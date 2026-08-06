@@ -1,7 +1,16 @@
 ---
-title: "JTF: COUGAR"
+title: "JTF- COUGAR"
 section: "FACTIONS (Player)"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/f63a82ee-e622-4363-b3ba-c33209ccaf19/aj1+patch.jpg"]
+images: ["/media/lore/plfct-jtfcougar/aj1+patch.jpg"]
 sourcePath: "/plfct-jtfcougar"
 ---
+
+A USSOCOM based faction wearing TAN uniforms in Autumn Justice 1.
+In the early years, we used real world units and countries until we decided it made a richer experience while avoiding unintentional disrespect (and very un-youtubable moments) by switching to fictional parallel units and nations.
+
+Years Active- 2008
+Campaigns-
+Ubezbekistan (Autumn Justice 1)
+
+For budget reasons, the insignia patch of this unit was also the event patch, shown below.

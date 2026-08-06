@@ -1,7 +1,33 @@
 ---
-title: "UNITED NATIONS; Various Units"
+title: "UNITED NATIONS PEACE KEEPING\nTASK FORCES- (FICTIONAL)"
 section: "FACTIONS (Role Players)"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/6dded1fd-ebff-4dfb-a4e8-dc2c53be346a/un+patch.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1e3ebfbc-0739-4dd2-ac1b-a2db3be1e711/so15+for+IG.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/773150b4-05db-4677-831c-b045ae97cd63/DSC_0077.JPG","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/5fa4bf05-1202-4136-a458-8017cc779736/SO9_0025.JPG"]
+images: ["/media/lore/rtfct-un-1/un+patch.jpg","/media/lore/rtfct-un-1/so15+for+IG.jpg","/media/lore/rtfct-un-1/DSC_0077.JPG","/media/lore/rtfct-un-1/SO9_0025.JPG"]
 sourcePath: "/rtfct-un-1"
 ---
+
+The United Nations deploys a variety of Joint Peace Keeping Task Forces to conflict zones throughout the Stagoverse. These JPKTF groups protect local civilians and infrastructure and provide a framework for future governance and independence from tyranny, warlords, genocides, and other calamities. These JPKTF work with and ally with a variety of NGOs, Governments, Militaries, and Private Contractor firms where appropriate and necessary to conduct their missions.
+
+Flag & Insignia-
+Shown above, the white and blue global flag.
+Additional insignia may be present on individual task forces.
+
+UNIFORMS-
+JPKTF members wear UN Blue berets/Helmets, and Vests with UN Insignia as well as the shirt/pants uniform of their home countries.
+
+Recent Peace Keeping Task Forces (PKTF)
+
+- Azermenajan/Caucasus
+
+- Balkans/ISB
+
+- Central America/San Petheo
+
+- Hindu-Kush/Ubezbekistan
+
+^ Above insert-
+International Support- Balkans
+JPKTF-Balkans insignia
+
+^Above-
+Italian members of UN-JPKTF- Caucasus, circa 2017

@@ -1,5 +1,5 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { useTinaCollection } from '../content/tina'
 import { Page } from '../site'
 import { loreSections } from '../content/lore'
 
@@ -8,10 +8,12 @@ function LoreEntries({ entries }) {
 }
 
 export default function Lore() {
-  const entries = useTinaCollection('loreEntry', loreSections.flatMap(({ title, entries }) => entries.map((entry) => ({ ...entry, section: title }))))
-  const sections = <div className="lore-sections">{loreSections.map(({ title }) => <section className="lore-section" key={title}>
+  useEffect(() => {
+    document.title = 'STAGOVERSE LORE (WANKAPEDIA) — STAGOPS'
+  }, [])
+  const sections = <div className="lore-sections">{loreSections.map(({ title, entries: sectionEntries }) => <section className="lore-section" key={title}>
       <h2>{title}</h2>
-      <LoreEntries entries={entries.filter((entry) => entry.section === title)} />
+      <LoreEntries entries={sectionEntries} />
     </section>)}</div>
-  return <Page contentPath="lore.md" title="WANKAPEDIA- STAGOVERSE LORE" light after={sections} />
+  return <Page contentPath="lore.md" title="WANKAPEDIA- STAGOVERSE LORE" light className="lore-menu-page" after={sections} />
 }

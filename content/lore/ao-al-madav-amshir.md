@@ -1,7 +1,13 @@
 ---
-title: "AL-MADAV/AMSHIR (RPC)"
+title: "AO- AL MADAV/ AMSHIR"
 section: "AOs"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/e2862c18-cc9d-4835-807e-eb103fb28a67/tandoori+furnace+player+map.jpg"]
+images: ["/media/lore/ao-al-madav-amshir/tandoori+furnace+player+map.jpg"]
 sourcePath: "/ao-al-madav-amshir"
 ---
+
+(Rockingham Paintball Club/ RPC AIRSOFT)
+
+2006- AMSHIR- A wild borderland between Pakistan, India, and Afghanistan erupts as a portion of the longstanding Pakistan-India conflict over Jammu & Kashmiri rights. (See “OP: TANDOORI FURNACE”)
+
+By 2008 it had been taken over by the Taliban. (See OP: OCTOBER SURPRISE 1)

@@ -1,7 +1,16 @@
 ---
-title: "ESOE"
+title: "Extremist State Organization: Europa (“ESOE”)"
 section: "FACTIONS (Player)"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/e57638aa-f69f-41a1-a773-b9ff6511361f/IMG_4692.jpg"]
+images: ["/media/lore/plfct-esoe/IMG_4692.jpg"]
 sourcePath: "/plfct-esoe"
 ---
+
+Originally a REDTEAM ONLY faction, we opened up ESOE to players as part of a 3 chapter story arc that somehow took 5 events to execute. ESOE forces wear black, and multicam black uniforms, fly the ESOE flag, and in some cases, wear the prayer headbands of their spiritual leader, Ali Khalil Al- Shirvani.
+
+Years Active- 2016-Present
+Campaigns-
+Azermenajan (Spring offensive 7 through Spring Offensive 8)
+Bagritznia- (Spring Offensive 14 through Autumn Justice 17)
+
+Notable Commanders-Matthew “DARKROAST” Coots

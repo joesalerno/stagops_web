@@ -28,10 +28,10 @@ export function Header() {
 }
 
 export function Signup() { return <form className="signup" onSubmit={(event) => event.preventDefault()}><p>Sign up to receive news and updates.</p><input aria-label="Email Address" type="email" placeholder="Email Address" required /><button type="submit">Sign Up</button></form> }
-export function Footer() { const site = useTinaDocument('site', 'site.json', fallbackSite); return <footer><SocialLinks facebook={site.facebook} instagram={site.instagram} /><Signup /><small>{site.copyright}</small></footer> }
+export function Footer() { const site = useTinaDocument('site', 'site.json', fallbackSite); return <footer><SocialLinks facebook={site.facebook} instagram={site.instagram} /><Signup /><small>Made with <a href="http://squarespace.com">Squarespace</a></small></footer> }
 export function Layout({ children }) { return <><Header />{children}<Footer /></> }
-export function Page({ title, children, light = false, contentPath, after }) {
+export function Page({ title, children, light = false, contentPath, after, className = '' }) {
   const content = useTinaDocument('page', contentPath, null)
   const pageIsLight = content?.theme === 'light' || light
-  return <main className={`page ${pageIsLight ? 'page-light' : ''}`}><h1>{content?.title || title}</h1>{content?.body ? <TinaMarkdown content={content.body} /> : children}{after}</main>
+  return <main className={`page ${pageIsLight ? 'page-light' : ''}${className ? ` ${className}` : ''}`}>{(content?.title || title) && <h1>{content?.title || title}</h1>}{content?.body ? <TinaMarkdown content={content.body} /> : children}{after}</main>
 }

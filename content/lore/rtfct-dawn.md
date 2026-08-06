@@ -1,7 +1,11 @@
 ---
-title: "ADF/DAWN"
+title: "Democratic Azer-Zigoni Workers Nation (DAWN)\n&\nAzer-Zigoni Defense Forces (ADF)"
 section: "FACTIONS (Role Players)"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/a4103fda-1977-4d8e-883c-1bc6d7cb30ad/DAWN+flag+CONCEPT.jpg"]
+images: ["/media/lore/rtfct-dawn/DAWN+flag+CONCEPT.jpg"]
 sourcePath: "/rtfct-dawn"
 ---
+
+### Following ASP’s defeat of the fascist and nationalists movements inside Azermenajan, elections stabilized a joint government made of both Azermenajani and Zigonian citizens that was still undermined by territorial disputes, distrust, and targeted killings by extremists working in the shadows.
+
+### To assist and stand up their own defense, the DAWN government formed the ADF. ADF personnel wore head to toe GREY uniforms and wore the DAWN insignia.

@@ -1,7 +1,13 @@
 ---
-title: "MAORNO Revolutionary Front (MRF; \"LOS VIBOROS\")"
+title: "Maorno Revolutionary Front (“MRF”)\n(“Los Viboros“)"
 section: "FACTIONS (Player)"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/37a42a75-f5f9-44b9-b6b7-f5d43ef01694/2021-06-26+15.16.43.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/d8bee762-557f-4af5-9f4e-c3ce443ba6a6/MAORNO+FLAG+signage.jpg"]
+images: ["/media/lore/plfct-mlf/2021-06-26+15.16.43.jpg","/media/lore/plfct-mlf/MAORNO+FLAG+signage.jpg"]
 sourcePath: "/plfct-mlf"
 ---
+
+The “voice and arms of the people” the MRF are waging a guerilla war in the Granja province of San Petheo in to reclaim their ancestral lands and assert their human rights. Los Viboros wear tropical patterned civilian clothing. Both the MRF and the Federales troops revere the sacred Quetzlgriff flag of San Petheo, however the MRF also has a “Viper Flag” shown below.
+
+Years Active- 2018-present
+Campaigns-
+SAN PETHEO (CLAWHAMMER series)

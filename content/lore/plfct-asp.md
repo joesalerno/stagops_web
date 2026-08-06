@@ -1,7 +1,20 @@
 ---
-title: "Atlas Security Partners"
+title: "Atlas Security Partners (ASP)"
 section: "FACTIONS (Player)"
 published: true
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/aa951e6f-2e72-4044-92b8-5a3038977079/ASP+flag+v1.jpg"]
+images: ["/media/lore/plfct-asp/ASP+flag+v1.jpg"]
 sourcePath: "/plfct-asp"
 ---
+
+A multi-national professional military force wearing TAN uniforms and using the ASP insignia formed to combat Russian “Deniable” mercenaries interfering with Azermenajan’s politics by being a “Deniable” US and NATO allied force.
+
+Named for fallen player and USARMY 7th group member, Robert “Atlas” Gagnon, and based on his high energy, get shit done, and keep smiling attitude, who will always be missed by those of us blessed enough to know him.
+
+Years Active- 2017-2024
+Campaigns- Azermenajan (Spring Offensive 9-Autumn Justice 12)
+Bagritznia- “SV:QE”- Present
+Notable Commanders-
+Pedr “Boomer” Seymour
+Brian “BKENN” McKENNA
+Nick “BAYONET“ Ferriera
+Ian “lostdad” Scudder
