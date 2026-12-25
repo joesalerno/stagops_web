@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tinacms dev -c \"vite\"",
-    "build": "tinacms build --local --noTelemetry --skip-cloud-checks && vite build",
+    "build": "node scripts/build.mjs",
     "tina:build": "tinacms build --local --noTelemetry --skip-cloud-checks",
     "lint": "eslint .",
     "preview": "vite preview"

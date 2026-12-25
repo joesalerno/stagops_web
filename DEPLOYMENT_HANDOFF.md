@@ -55,6 +55,7 @@ To enable direct form submissions:
 
 ---
 
+Wait do I need to create an account at tina.io if I want the owner to be able to edit the site online? How does that all work again? Do changes made with tina get pushed to git? I went to stagops-web.
 ## Step 4: Configure TinaCMS Cloud (Optional — Only If Owner Will Edit Online)
 
 Skip this step if content updates will be handled via Git or local `npm run dev`.
@@ -68,8 +69,9 @@ If the owner wants to edit pages/events online at `https://www.stagops.com/admin
    - `TINA_BRANCH` = `main`
    - `VITE_TINA_API_URL`
    - `VITE_TINA_TOKEN`
-4. Redeploy in Vercel and test signing in at `/admin/index.html`.
-5. **Important note for the owner:** The following pages currently read from code rather than live Tina collections:
+4. Redeploy in Vercel — `scripts/build.mjs` automatically switches from local mode to TinaCloud mode when `NEXT_PUBLIC_TINA_CLIENT_ID` and `TINA_TOKEN` are set, and `vercel.json` routes `/admin` to `/admin/index.html`.
+5. Test signing in at `https://www.stagops.com/admin`.
+6. **Important note for the owner:** The following pages currently read from code rather than live Tina collections:
    - `src/pages/EventTypes.jsx`
    - `src/pages/EventTypeArchive.jsx`
    - `src/pages/About.jsx`
