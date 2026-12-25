@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { Page } from '../site'
 
-const ANTLER_COVER = 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1706820152491-O9WXRLARDX2R4GDP2IR7/2024-02-01+15.19.43.jpg'
+const ANTLER_COVER = '/media/site/antlers-cover.jpg'
 
 export default function Antlers() {
   useEffect(() => {

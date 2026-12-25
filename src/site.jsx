@@ -27,8 +27,42 @@ export function Header() {
   return <header className={open ? 'menu-open' : ''}><Link className="logo" to="/">{site.logo}</Link><nav className="desktop-menu">{menuItems}</nav><div className="header-social"><SocialLinks facebook={site.facebook} instagram={site.instagram} /></div><button className="menu-button" onClick={() => setOpen(!open)} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}><i /><i /></button>{open && <nav className="menu">{menuItems}<SocialLinks facebook={site.facebook} instagram={site.instagram} /></nav>}</header>
 }
 
-export function Signup() { return <form className="signup" onSubmit={(event) => event.preventDefault()}><p>Sign up to receive news and updates.</p><input aria-label="Email Address" type="email" placeholder="Email Address" required /><button type="submit">Sign Up</button></form> }
-export function Footer() { const site = useTinaDocument('site', 'site.json', fallbackSite); return <footer><SocialLinks facebook={site.facebook} instagram={site.instagram} /><Signup /><small>Made with <a href="http://squarespace.com">Squarespace</a></small></footer> }
+export function Signup() {
+  const endpoint = import.meta.env.VITE_SIGNUP_FORM_URL || ''
+  const [status, setStatus] = useState({ state: 'idle', message: '' })
+
+  async function handleSubmit(event) {
+    event.preventDefault()
+    const form = event.currentTarget
+    const email = new FormData(form).get('email')?.toString().trim()
+    if (!email) return
+    if (!endpoint) {
+      setStatus({ state: 'info', message: 'Newsletter signup is not connected yet. Email info@stagops.com to join updates.' })
+      return
+    }
+    setStatus({ state: 'submitting', message: '' })
+    try {
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ email }),
+      })
+      if (!response.ok) throw new Error('Request failed')
+      form.reset()
+      setStatus({ state: 'success', message: 'Thanks for signing up!' })
+    } catch {
+      setStatus({ state: 'error', message: 'Could not subscribe right now. Please email info@stagops.com.' })
+    }
+  }
+
+  return <form className="signup" onSubmit={handleSubmit}>
+    <p>Sign up to receive news and updates.</p>
+    <input name="email" aria-label="Email Address" type="email" placeholder="Email Address" required disabled={status.state === 'submitting'} />
+    <button type="submit" disabled={status.state === 'submitting'}>{status.state === 'submitting' ? 'Sending...' : 'Sign Up'}</button>
+    {status.message && <p className={`form-status form-status-${status.state}`} role="status">{status.message}</p>}
+  </form>
+}
+export function Footer() { const site = useTinaDocument('site', 'site.json', fallbackSite); return <footer><SocialLinks facebook={site.facebook} instagram={site.instagram} /><Signup /><small>{site.copyright || fallbackSite.copyright}</small></footer> }
 export function Layout({ children }) { return <><Header />{children}<Footer /></> }
 export function Page({ title, children, light = false, contentPath, after, className = '' }) {
   const content = useTinaDocument('page', contentPath, null)

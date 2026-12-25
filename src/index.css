@@ -318,6 +318,10 @@ footer small { color: #fff; font-size: 16px; font-weight: 300; }
 .contact-name legend { grid-column: 1 / -1; margin-bottom: 6px; }
 .contact-page .contact input, .contact-page .contact textarea { background: #fafafa; color: #000; border: 1px solid #bbb; }
 .contact-page .contact button { justify-self: start; background: #fff; color: #000; padding: 14px 28px; font-weight: 500; }
+.contact-page .contact button:disabled, .signup button:disabled { opacity: .65; cursor: default; }
+.form-status { width: 100%; margin: 8px 0 0; font-size: 14px; color: #fff; }
+.form-status-error { color: #ffb4a9; }
+.form-status-success { color: #b7f5c4; }
 
 @media (max-width: 800px) {
 	.home-copy h2 { font-size: 32px; }

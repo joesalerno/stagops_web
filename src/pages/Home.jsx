@@ -11,7 +11,7 @@ const fallbackHome = {
   title: '2026 Events',
   slides: carouselImages,
   videoUrl: 'https://www.youtube.com/embed/vG2CCy3VdTQ',
-  videoPoster: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1615806023310-EILFA2N7O4S1U0UC0MTT/Untitled-1.jpg?format=1500w',
+  videoPoster: '/media/site/video-poster.jpg',
 }
 
 function FallbackEvents() {

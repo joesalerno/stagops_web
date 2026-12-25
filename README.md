@@ -36,6 +36,23 @@ npm run build
 
 The Tina schema lives in `tina/config.js`. Generated files are placed in `tina/__generated__/` and `public/admin/`; they should not be edited by hand.
 
+## Deployment & Handoff
+
+Copy `.env.example` to configure optional environment variables in Vercel:
+
+- `VITE_CONTACT_FORM_URL` — JSON POST endpoint (e.g., Formspree) for `/contact`. Falls back to `mailto:info@stagops.com` when unset.
+- `VITE_SIGNUP_FORM_URL` — JSON POST endpoint for the footer newsletter signup. Shows a fallback notice when unset.
+- `VITE_TINA_API_URL`, `VITE_TINA_TOKEN`, `NEXT_PUBLIC_TINA_CLIENT_ID`, `TINA_TOKEN`, `TINA_BRANCH` — only needed if enabling live editing via TinaCMS Cloud at `/admin`.
+
+Core site images (`/media/site/`) and all 58 `/media` patch thumbnails (`/media/patches/`) are stored locally. To mirror the remaining ~1,800 past-event gallery photos before cancelling Squarespace, run:
+
+```bash
+node scripts/mirror-gallery-media.mjs --dry-run
+node scripts/mirror-gallery-media.mjs
+```
+
+`public/sitemap.xml` and `public/robots.txt` are included for search indexing after domain cutover.
+
 ## Content Conventions
 
 Images uploaded through Tina are stored under `public/media/`. Route slugs come from document filenames, so rename a document only when the corresponding URL should change.

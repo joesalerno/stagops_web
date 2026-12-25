@@ -5,7 +5,7 @@ const eventTypeSections = [
   {
     slug: 'stratops',
     title: 'STRATEGIC OPERATIONS-',
-    image: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1631994810849-GRWZ7F28VJI7QT4P3UZP/A+Stratops+logo+TOWER+6x8+72+dpi.png?format=750w',
+    image: '/media/site/event-type-stratops.png',
     paragraphs: [
       'STRATOPs are Epic-scale Force on Force events that feature combat vehicles (AO dependent), opfor/actors (STAGOPS REDTEAM), pyro/blanks/special effects, special missions, challenging scenarios, and more. Our most “Game Like” experience, STRATOPS remain experience based in a storyline that links each event into the next and are Typically 16+, Entry level to Intermediate MILSIM. (Ex- Autumn Justice, Clawhammer, October Surprise, Spring Offensive.)',
       'The next STRATOPS-',
@@ -18,7 +18,7 @@ const eventTypeSections = [
   {
     slug: 'fdx',
     title: 'FIELD DEPLOYMENT EXERCISES (FDX)',
-    image: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1631994863587-X2VUUSVNL0ZY4R5UKLX6/C+FIELDEX+logo+8x6+72dpi.jpg?format=750w',
+    image: '/media/site/event-type-fdx.jpg',
     paragraphs: [
       'FDX’s are 24-36 hour continuous milsim experiences where players join a unit living in the field for the entire duration under austere conditions, facing a variety of unique challenges, resolving realistic scenarios while opposed by a professional opfor unit. FDXs are 21 plus, Intermediate to advanced MILSIM with an explicit expectation of sleep deprivation, psychological, and physical stresses as a required component you must adapt for. There is no safe zones, or car access during an FDX. (Ex- MidSummer Nightmare.)',
       'The Next FDX-',
@@ -29,7 +29,7 @@ const eventTypeSections = [
   {
     slug: 'tier-1',
     title: 'STAGOPS TIER-1 EVENTS-',
-    image: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1631994950680-Q8DYO83HXHDFO4NQQU0E/B+Tier+1_TACOPS+logo+8x6+72.jpg?format=750w',
+    image: '/media/site/event-type-tier-1.jpg',
     paragraphs: [
       'Small unit advanced tactical simulations where each unit briefs, plots, and executes a revolving series of high stakes, pass/fail, JSOC/SOF based missions, in a complex storyline against a sophisticated enemy network (Portrayed by STAGOPS REDTEAM). After dark, the event culminates in a complex force on force pass/fail SOF raid of historic proportions. 21+, advanced milsim, invite only. (Ex- Operation Copper Green, JTF- Manticore, OP:SCAPEGOAT, OP:RADIANT DAWN, etc)',
       'The Next T1- November 21, 2026\n(INVITE ONLY)',
@@ -39,7 +39,7 @@ const eventTypeSections = [
   {
     slug: 'training',
     title: 'STAGOPS TRAINING & DEVELOPMENT-',
-    image: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1631995094437-IYMJYF0ON7MZUXIJ9KPI/D+T+and+D+logo+72dpi+6x8.jpg?format=750w',
+    image: '/media/site/event-type-training.jpg',
     paragraphs: [
       'Military and Airsoft Tactical trainers help you fight decisively in any terrain, any time, and under any conditions through easy to stack lessons based on combat psychology, building individual and shared skillsets. Open to all ages and experience levels. (Ex- TACAPPS, Staghunt, Kill and Grill, Low Light, No Light, Maritime ops, etc.)',
       'The Next T&D Events-',
@@ -80,7 +80,7 @@ const legacyEventList = [
     title: 'Operation Clawhammer 2',
     date: 'Saturday, June 27, 2020 · 7:00 AM – 5:00 PM',
     address: 'Harris Farm Airsoft Field',
-    image: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1591039889808-60YJDH24MXYY7K32K538/03+clawhammer+2+event+banner.png',
+    image: '/media/site/event-clawhammer-2.png',
     href: '/eventypes/clawhammer-2',
   },
 ]

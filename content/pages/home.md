@@ -27,7 +27,7 @@ slides:
   - /media/home-carousel/23.jpg
   - /media/home-carousel/24.jpg
 videoUrl: 'https://www.youtube.com/embed/vG2CCy3VdTQ'
-videoPoster: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1615806023310-EILFA2N7O4S1U0UC0MTT/Untitled-1.jpg?format=1500w'
+videoPoster: '/media/site/video-poster.jpg'
 ---
 
 **Staghunt 2026-** (APRIL 24-26- Advanced Action Sports Milsim Park, Granville MA)
