@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { Link } from 'react-router-dom'
 
 const eventTypeSections = [
   {
@@ -53,19 +54,19 @@ const legacyEventList = [
   {
     title: 'Midsummer Nightmare: 4',
     date: 'Fri, Aug 20, 2021 4:00 PM – Sun, Aug 22, 2021 12:00 PM',
-    href: 'https://www.stagops.com/eventypes/midsummer-nightmare-4',
+    href: '/eventypes/midsummer-nightmare-4',
     gcal: 'http://www.google.com/calendar/event?action=TEMPLATE&text=Midsummer%20Nightmare%3A%204&dates=20210820T200000Z/20210822T160000Z',
   },
   {
     title: 'CLAWHAMMER 3: SHATTERED IDOLS',
     date: 'Saturday, June 26, 2021 · 7:30 AM – 5:00 PM',
-    href: 'https://www.stagops.com/eventypes/clawhammer-3-shattered-idols',
+    href: '/eventypes/clawhammer-3-shattered-idols',
     gcal: 'http://www.google.com/calendar/event?action=TEMPLATE&text=CLAWHAMMER%203%3A%20SHATTERED%20IDOLS&dates=20210626T113000Z/20210626T210000Z',
   },
   {
     title: 'Spring Offensive 13',
     date: 'Sat, May 22, 2021 7:00 AM – Sun, May 23, 2021 6:00 PM',
-    href: 'https://www.stagops.com/eventypes/spring-offensive-13',
+    href: '/eventypes/spring-offensive-13',
     gcal: 'http://www.google.com/calendar/event?action=TEMPLATE&text=Spring%20Offensive%2013&dates=20210522T110000Z/20210523T220000Z',
   },
   {
@@ -73,14 +74,14 @@ const legacyEventList = [
     date: 'Fri, Apr 23, 2021 4:00 PM – Sun, Apr 25, 2021 5:00 PM',
     address: 'TOLCOM',
     map: 'http://maps.google.com?q=1043%20Burt%20Hill%20Road%20Tolland,%20MA,%2001034%20United%20States',
-    href: 'https://www.stagops.com/eventypes/staghunt-2021',
+    href: '/eventypes/staghunt-2021',
   },
   {
     title: 'Operation Clawhammer 2',
     date: 'Saturday, June 27, 2020 · 7:00 AM – 5:00 PM',
     address: 'Harris Farm Airsoft Field',
     image: 'https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/1591039889808-60YJDH24MXYY7K32K538/03+clawhammer+2+event+banner.png',
-    href: 'https://www.stagops.com/eventypes/clawhammer-2',
+    href: '/eventypes/clawhammer-2',
   },
 ]
 
@@ -110,14 +111,14 @@ export default function EventTypes() {
       <div className="event-types-archive-inner">
         {legacyEventList.map((ev) => (
           <article className="legacy-event-item" key={ev.title}>
-            {ev.image && <a href={ev.href} target="_blank" rel="noreferrer"><img src={ev.image} alt={ev.title} /></a>}
+            {ev.image && <Link to={ev.href}><img src={ev.image} alt={ev.title} /></Link>}
             <div>
-              <h3><a href={ev.href} target="_blank" rel="noreferrer">{ev.title}</a></h3>
+              <h3><Link to={ev.href}>{ev.title}</Link></h3>
               <p className="legacy-event-meta">{ev.date}</p>
               {ev.address && <p className="legacy-event-meta">{ev.address}{ev.map && <> (<a href={ev.map} target="_blank" rel="noreferrer">map</a>)</>}</p>}
               <p className="legacy-event-links">
                 {ev.gcal && <a href={ev.gcal} target="_blank" rel="noreferrer">Google Calendar</a>}
-                <a href={ev.href} target="_blank" rel="noreferrer">View Event &rarr;</a>
+                <Link to={ev.href}>View Event &rarr;</Link>
               </p>
             </div>
           </article>

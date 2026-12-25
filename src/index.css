@@ -242,7 +242,8 @@ footer small { color: #fff; font-size: 16px; font-weight: 300; }
 .event-types-hero { background: #38383b; color: #fff; padding: 72px 5.1vw; text-align: center; }
 .event-types-hero h2 { margin: 0; font-size: 44.8px; font-weight: 500; color: #fff; }
 .event-type-band { background: #fff; color: #000; padding: 64px 5.1vw; border-bottom: 1px solid #e5e5e5; }
-.event-type-band .type { max-width: 1100px; margin: 0 auto; grid-template-columns: 260px 1fr; gap: 48px; }
+.event-type-band .type { max-width: 1200px; margin: 0 auto; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.event-type-band .type img { width: 100%; max-width: 576px; height: auto; justify-self: center; }
 .event-type-band .type h2 { margin: 0 0 18px; font-size: 26px; font-weight: 500; color: #000; }
 .event-type-band .type p { color: #000; margin: 0 0 14px; }
 .preserve-lines { white-space: pre-line; }
@@ -258,6 +259,22 @@ footer small { color: #fff; font-size: 16px; font-weight: 300; }
 .legacy-event-links { display: flex; gap: 20px; flex-wrap: wrap; margin: 12px 0 0; }
 .legacy-event-links a { color: #fff; text-decoration: underline; }
 
+/* Event Type detail page (/eventypes/:slug) */
+.eventype-detail-page { padding: 72px 5.1vw 110px; }
+.eventype-detail { max-width: 1100px; margin: 0 auto; }
+.eventype-back { margin: 0 0 40px; }
+.eventype-article { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 56px; align-items: start; }
+.eventype-meta-col h1 { font-size: 36px; font-weight: 500; margin: 0 0 18px; }
+.eventype-date, .eventype-address, .eventype-gcal { margin: 0 0 12px; }
+
+/* Antlers landing page (/antlers) */
+.antlers-page { padding: 72px 5.1vw 110px; }
+.antlers-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; }
+.antlers-card { display: block; text-decoration: none; color: #000; }
+.antlers-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 14px; }
+.antlers-card h3 { margin: 0; font-size: 22px; font-weight: 500; }
+.lore-link-unlinked { font-size: 14px; line-height: 1.8; color: #000; }
+
 /* Media / Past Events page */
 .media-page { background: #38383b; color: #fff; padding: 64px 5.1vw 110px; }
 .media-page > h1 { max-width: 1200px; margin: 0 auto 48px; font-size: 25.6px; font-weight: 400; color: #a8a6a1; text-align: center; }
@@ -267,9 +284,9 @@ footer small { color: #fff; font-size: 16px; font-weight: 300; }
 
 /* Sponsors / Partners page */
 .sponsors-page { padding: 72px 5.1vw 110px; }
-.sponsors-page > h1, .sponsors-grid { max-width: 960px; margin-left: auto; margin-right: auto; }
+.sponsors-page > h1, .sponsors-grid { max-width: 1100px; margin-left: auto; margin-right: auto; }
 .sponsors-page > h1 { font-size: 36px; margin-bottom: 42px; }
-.sponsors-grid { display: grid; gap: 36px; }
+.sponsors-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 64px; }
 .sponsor-item h4 { margin: 0 0 10px; font-size: 25.6px; font-weight: 500; color: #000; }
 .sponsor-item p { margin: 0 0 12px; color: #000; }
 .sponsor-item a { color: #000; text-decoration: underline; }
@@ -306,6 +323,9 @@ footer small { color: #fff; font-size: 16px; font-weight: 300; }
 	.home-copy h2 { font-size: 32px; }
 	.event-types-hero h2 { font-size: 32px; }
 	.event-type-band .type { grid-template-columns: 1fr; gap: 24px; }
+	.eventype-article { grid-template-columns: 1fr; gap: 32px; }
+	.antlers-grid { grid-template-columns: 1fr; }
+	.sponsors-grid { grid-template-columns: 1fr; gap: 32px; }
 	.media-page .media-list { grid-template-columns: 1fr; }
 	.about-member { grid-template-columns: 1fr; gap: 20px; }
 	.contact-layout { grid-template-columns: 1fr; gap: 40px; }

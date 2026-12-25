@@ -18,12 +18,12 @@ export default function Contact() {
         <fieldset className="contact-name">
           <legend>Name</legend>
           <label>
-            <input name="firstName" required />
             <span>First Name <em>(required)</em></span>
+            <input name="firstName" required />
           </label>
           <label>
-            <input name="lastName" required />
             <span>Last Name <em>(required)</em></span>
+            <input name="lastName" required />
           </label>
         </fieldset>
         <label>

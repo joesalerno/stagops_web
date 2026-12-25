@@ -6,7 +6,7 @@ export default function Sponsors() {
     document.title = 'PARTNERS — STAGOPS'
     return () => { document.title = 'STAGOPS' }
   }, [])
-  return <Page contentPath="sponsors.md" title="PARTNERS" light className="sponsors-page">
+  return <Page title={null} light className="sponsors-page">
     <div className="sponsors-grid">
       <section className="sponsor-item">
         <h4>High Power Airsoft</h4>
