@@ -2,7 +2,6 @@ import antlersImage from '../assets/home-carousel/01.jpg'
 import aoImage from '../assets/home-carousel/02.jpg'
 import playerFactionImage from '../assets/home-carousel/03.jpg'
 import rolePlayerFactionImage from '../assets/home-carousel/04.jpg'
-import { loreMedia } from './loreMedia'
 import { loreRemote } from './loreRemote'
 
 export const loreSections = [
@@ -88,7 +87,7 @@ export const loreEntries = loreSections.flatMap(({ title: section, image, entrie
     pageTitle: remote?.pageTitle,
     section,
     image,
-    images: remote ? remote.images : (loreMedia[entry.slug] || [image]),
+    images: remote ? remote.images : [image],
     paragraphs: remote?.paragraphs || entry.paragraphs || [],
     blocks: remote?.blocks || [],
     sourcePath: entry.slug === 'antlers-gallery' ? '/antlers/gallery' : `/${entry.slug}`,

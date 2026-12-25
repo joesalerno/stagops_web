@@ -52,25 +52,45 @@ let downloaded = 0
 let skipped = 0
 let failed = 0
 
-for (const [base, entry] of urlToLocal.entries()) {
-  if (fs.existsSync(entry.diskPath)) {
-    skipped++
-    continue
-  }
-  try {
-    const res = await fetch(entry.downloadUrl)
-    if (!res.ok) throw new Error(`HTTP ${res.status}`)
-    const buf = Buffer.from(await res.arrayBuffer())
-    fs.writeFileSync(entry.diskPath, buf)
-    downloaded++
-    if ((downloaded + skipped) % 50 === 0) {
-      console.log(`Progress: ${downloaded} downloaded, ${skipped} skipped, ${failed} failed`)
+const entries = [...urlToLocal.entries()]
+const concurrency = 8
+let nextIndex = 0
+
+async function downloadWithRetry(url) {
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const res = await fetch(url)
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      return Buffer.from(await res.arrayBuffer())
+    } catch (err) {
+      if (attempt === 2) throw err
     }
-  } catch (err) {
-    failed++
-    console.error(`FAILED: ${base} (${err.message})`)
   }
 }
+
+async function worker() {
+  while (nextIndex < entries.length) {
+    const [base, entry] = entries[nextIndex++]
+    if (fs.existsSync(entry.diskPath)) {
+      skipped++
+      continue
+    }
+    try {
+      const buf = await downloadWithRetry(entry.downloadUrl)
+      fs.writeFileSync(entry.diskPath, buf)
+      downloaded++
+    } catch (err) {
+      failed++
+      console.error(`FAILED: ${base} (${err.message})`)
+    }
+    const done = downloaded + skipped + failed
+    if (done % 100 === 0 || done === entries.length) {
+      console.log(`Progress: ${done}/${entries.length} (${downloaded} downloaded, ${skipped} skipped, ${failed} failed)`)
+    }
+  }
+}
+
+await Promise.all(Array.from({ length: concurrency }, worker))
 
 for (const file of targets) {
   let text = fs.readFileSync(file, 'utf8')

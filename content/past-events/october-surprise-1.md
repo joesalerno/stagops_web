@@ -1,7 +1,7 @@
 ---
 title: "October Surprise 1"
 heading: "Autumn Justice 1"
-images: ["https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/a9a33edc-f986-40cf-aa37-625b2067d1ca/RPC+OCTOBER+SURPRISE.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/85bc1010-ba0d-43d2-94cd-921fec991c3b/loggin+crew.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/dc18678b-5391-4ee8-9453-4bb3a0930f55/logging+rd.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/e937e322-2d59-43cc-a36f-5a3c0c9d26b5/RPC+042708+cobalt.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/4a73ac82-0cef-4eb6-97bd-950bae10ca03/RPC+042708dan.jpg","https://images.squarespace-cdn.com/content/v1/5ecd8db0e349354c54c70bce/5fe92a93-3c18-4e08-9528-5b096948ef2a/l_fa1699e69342624e52843e80874a74cf.jpg"]
+images: ["/media/gallery/6e48814610b5.jpg","/media/gallery/3f4859ea5a9e.jpg","/media/gallery/a04cada145d0.jpg","/media/gallery/51fca26516b9.jpg","/media/gallery/be2e55784c7d.jpg","/media/gallery/895f953de11c.jpg"]
 resources: []
 ---
 
