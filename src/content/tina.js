@@ -3,17 +3,21 @@ import { createClient } from 'tinacms/dist/client'
 import { TinaMarkdown } from 'tinacms/dist/rich-text'
 import { queries } from '../../tina/__generated__/types.js'
 
-const client = createClient({
-  url: import.meta.env.VITE_TINA_API_URL || 'http://localhost:4001/graphql',
-  token: import.meta.env.VITE_TINA_TOKEN || '',
-  queries,
-})
+const tinaApiUrl = import.meta.env.VITE_TINA_API_URL || (import.meta.env.DEV ? 'http://localhost:4001/graphql' : '')
+
+const client = tinaApiUrl
+  ? createClient({
+      url: tinaApiUrl,
+      token: import.meta.env.VITE_TINA_TOKEN || '',
+      queries,
+    })
+  : null
 
 export function useTinaDocument(collection, relativePath, fallback) {
   const [document, setDocument] = useState(fallback)
 
   useEffect(() => {
-    if (!relativePath) return undefined
+    if (!client || !relativePath) return undefined
     const query = client.queries[collection]
     if (!query) return undefined
 
@@ -36,6 +40,7 @@ export function useTinaCollection(collection, fallback) {
   const fallbackRef = useRef(fallback)
 
   useEffect(() => {
+    if (!client) return undefined
     const query = client.queries[`${collection}Connection`]
     if (!query) return undefined
 

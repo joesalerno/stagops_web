@@ -57,7 +57,7 @@ export default function Home() {
   const image = slideImages[currentImageIndex]
   const videoUrl = page.videoUrl ? `${page.videoUrl}${page.videoUrl.includes('?') ? '&' : '?'}autoplay=1` : ''
 
-  return <main>
+  return <main className="home-main">
     <section className="home-media">
       <div className="home-carousel" aria-label="STAGOPS event photos">
         <div className="home-carousel-stage">
@@ -71,25 +71,29 @@ export default function Home() {
       </div>
     </section>
 
-    <section className={`home-video${isVideoPlaying ? ' is-playing' : ''}${isVideoReady ? ' is-ready' : ''}`} aria-label="STAGOPS intro video">
-      <button className="intro-video-trigger" type="button" onClick={() => setIsVideoPlaying(true)} aria-label="Play STAGOPS intro video">
-        <img className="intro-video-poster" src={page.videoPoster || fallbackHome.videoPoster} alt="" />
-        <span className="intro-video-shade" aria-hidden="true" />
-        <span className="intro-video-icon" aria-hidden="true" />
-      </button>
-      {isVideoPlaying && <iframe
-        className="intro-video-frame"
-        src={videoUrl}
-        title="STAGOPS intro video"
-        allow="autoplay; fullscreen"
-        allowFullScreen
-        onLoad={() => setIsVideoReady(true)}
-      />}
+    <section className="home-video-section">
+      <div className={`home-video${isVideoPlaying ? ' is-playing' : ''}${isVideoReady ? ' is-ready' : ''}`} aria-label="STAGOPS intro video">
+        <button className="intro-video-trigger" type="button" onClick={() => setIsVideoPlaying(true)} aria-label="Play STAGOPS intro video">
+          <img className="intro-video-poster" src={page.videoPoster || fallbackHome.videoPoster} alt="" />
+          <span className="intro-video-shade" aria-hidden="true" />
+          <span className="intro-video-icon" aria-hidden="true" />
+        </button>
+        {isVideoPlaying && <iframe
+          className="intro-video-frame"
+          src={videoUrl}
+          title="STAGOPS intro video"
+          allow="autoplay; fullscreen"
+          allowFullScreen
+          onLoad={() => setIsVideoReady(true)}
+        />}
+      </div>
     </section>
 
     <section className="home-copy">
-      <h1>{page.title}</h1>
-      <TinaContent content={page.body} fallback={<FallbackEvents />} />
+      <div className="home-copy-inner">
+        <h2>{page.title}</h2>
+        <TinaContent content={page.body} fallback={<FallbackEvents />} />
+      </div>
     </section>
 
   </main>

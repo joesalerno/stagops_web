@@ -26,6 +26,7 @@ export default function LoreEntry() {
 
   useEffect(() => {
     document.title = pageTitle || 'STAGOPS'
+    return () => { document.title = 'STAGOPS' }
   }, [pageTitle])
 
   if (!entry) return <Page title="Lore entry not found" light />

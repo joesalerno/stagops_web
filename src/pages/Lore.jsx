@@ -10,6 +10,7 @@ function LoreEntries({ entries }) {
 export default function Lore() {
   useEffect(() => {
     document.title = 'STAGOVERSE LORE (WANKAPEDIA) — STAGOPS'
+    return () => { document.title = 'STAGOPS' }
   }, [])
   const sections = <div className="lore-sections">{loreSections.map(({ title, entries: sectionEntries }) => <section className="lore-section" key={title}>
       <h2>{title}</h2>

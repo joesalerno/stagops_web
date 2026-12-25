@@ -12,5 +12,5 @@ export default function Media() {
         <span>{event.title}</span>
       </Link>)}
     </div>
-  return <Page contentPath="media.md" title="Click the patches below for past event details" light after={events} />
+  return <Page contentPath="media.md" title="Click the patches below for past event details" className="media-page" after={events} />
 }

@@ -211,3 +211,103 @@ footer small { color: #fff; font-size: 16px; font-weight: 300; }
 	.lore-section:nth-child(3) { padding-bottom: 204px; }
 	.lore-section:nth-child(4) { padding-bottom: 235px; }
 }
+
+/* Legacy theme parity overrides */
+.page { background: #38383b; color: #fff; }
+.page p { color: #fff; }
+.page a { color: #fff; }
+.page-light { background: #fff; color: #000; }
+.page-light p { color: #000; }
+.page-light a { color: #000; }
+
+/* Home page (full-width dark sections) */
+.home-main { width: 100%; max-width: none; background: #38383b; color: #fff; }
+.home-media { padding: 0; background: #38383b; }
+.home-video-section { background: #38383b; padding: 36px 5.1vw 0; }
+.home-video-section .home-video { max-width: 1200px; margin: 0 auto; }
+.home-copy { max-width: none; width: 100%; margin: 0; padding: 64px 5.1vw 96px; background: #38383b; color: #fff; }
+.home-copy-inner { max-width: 960px; margin: 0 auto; }
+.home-copy h2 { font-size: 44.8px; font-weight: 500; line-height: 1.25; color: #fff; margin: 0 0 28px; }
+.home-copy p { color: #fff; }
+
+/* Upcoming events / WARNORDERS */
+.upcoming-events-page { min-height: 55vh; padding: 80px 5.1vw 110px; }
+.upcoming-events-page h1, .upcoming-events-page .event-links { max-width: 960px; margin-left: auto; margin-right: auto; }
+.upcoming-events-page h1 { font-size: 32px; color: #fff; margin-bottom: 36px; }
+.upcoming-events-page .event-links { display: grid; gap: 18px; font-size: 20px; }
+.upcoming-events-page .event-links a { color: #fff; text-decoration: underline; }
+
+/* Event Types page */
+.event-types-page { width: 100%; max-width: none; }
+.event-types-hero { background: #38383b; color: #fff; padding: 72px 5.1vw; text-align: center; }
+.event-types-hero h2 { margin: 0; font-size: 44.8px; font-weight: 500; color: #fff; }
+.event-type-band { background: #fff; color: #000; padding: 64px 5.1vw; border-bottom: 1px solid #e5e5e5; }
+.event-type-band .type { max-width: 1100px; margin: 0 auto; grid-template-columns: 260px 1fr; gap: 48px; }
+.event-type-band .type h2 { margin: 0 0 18px; font-size: 26px; font-weight: 500; color: #000; }
+.event-type-band .type p { color: #000; margin: 0 0 14px; }
+.preserve-lines { white-space: pre-line; }
+.event-types-archive { background: #38383b; color: #fff; padding: 72px 5.1vw 96px; }
+.event-types-archive-inner { max-width: 1100px; margin: 0 auto; display: grid; gap: 48px; }
+.legacy-event-item { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: start; border-bottom: 1px solid rgba(255, 255, 255, .15); padding-bottom: 36px; }
+.legacy-event-item:last-child { border-bottom: 0; padding-bottom: 0; }
+.legacy-event-item img { display: block; max-width: 420px; width: 100%; height: auto; }
+.legacy-event-item h3 { margin: 0 0 8px; font-size: 28px; font-weight: 400; color: #fff; }
+.legacy-event-item h3 a { color: #fff; text-decoration: none; }
+.legacy-event-item h3 a:hover { text-decoration: underline; }
+.legacy-event-meta { margin: 0 0 8px; color: #d0d0d0; }
+.legacy-event-links { display: flex; gap: 20px; flex-wrap: wrap; margin: 12px 0 0; }
+.legacy-event-links a { color: #fff; text-decoration: underline; }
+
+/* Media / Past Events page */
+.media-page { background: #38383b; color: #fff; padding: 64px 5.1vw 110px; }
+.media-page > h1 { max-width: 1200px; margin: 0 auto 48px; font-size: 25.6px; font-weight: 400; color: #a8a6a1; text-align: center; }
+.media-page .media-list { max-width: 1200px; margin: 0 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.media-page .media-event { background: #2c2d30; color: #fff; }
+.media-page .media-event span { font-size: 18px; color: #fff; }
+
+/* Sponsors / Partners page */
+.sponsors-page { padding: 72px 5.1vw 110px; }
+.sponsors-page > h1, .sponsors-grid { max-width: 960px; margin-left: auto; margin-right: auto; }
+.sponsors-page > h1 { font-size: 36px; margin-bottom: 42px; }
+.sponsors-grid { display: grid; gap: 36px; }
+.sponsor-item h4 { margin: 0 0 10px; font-size: 25.6px; font-weight: 500; color: #000; }
+.sponsor-item p { margin: 0 0 12px; color: #000; }
+.sponsor-item a { color: #000; text-decoration: underline; }
+
+/* About page */
+.about-page { width: 100%; max-width: none; }
+.about-hero { background: #fff; color: #000; padding: 72px 5.1vw; text-align: center; }
+.about-hero h1 { max-width: 960px; margin: 0 auto; font-size: 40.2px; font-weight: 500; color: #000; }
+.about-body { background: #38383b; color: #fff; padding: 72px 5.1vw 110px; }
+.about-inner { max-width: 1100px; margin: 0 auto; }
+.about-intro { font-size: 18px; margin: 0 0 56px; color: #fff; }
+.about-team { display: grid; gap: 56px; }
+.about-member { display: grid; grid-template-columns: 320px 1fr; gap: 40px; align-items: start; }
+.about-member img { display: block; width: 100%; height: auto; object-fit: cover; }
+.about-member h2 { margin: 0 0 14px; font-size: 24px; font-weight: 500; color: #fff; }
+.about-member p { margin: 0; color: #fff; }
+.about-member a { color: #fff; text-decoration: underline; }
+
+/* Contact page */
+.contact-page { background: #38383b; color: #fff; padding: 72px 5.1vw 110px; }
+.contact-layout { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 64px; align-items: start; }
+.contact-info h3 { margin: 0 0 24px; font-size: 35.2px; font-weight: 400; color: #fff; }
+.contact-info p { color: #fff; margin: 0 0 18px; }
+.contact-info a { color: #fff; text-decoration: underline; }
+.contact-page .contact { max-width: none; margin-top: 0; gap: 18px; }
+.contact-page .contact label, .contact-page .contact legend { display: grid; gap: 6px; font-size: 14px; color: #fff; }
+.contact-page .contact em { font-style: normal; opacity: .75; }
+.contact-name { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.contact-name legend { grid-column: 1 / -1; margin-bottom: 6px; }
+.contact-page .contact input, .contact-page .contact textarea { background: #fafafa; color: #000; border: 1px solid #bbb; }
+.contact-page .contact button { justify-self: start; background: #fff; color: #000; padding: 14px 28px; font-weight: 500; }
+
+@media (max-width: 800px) {
+	.home-copy h2 { font-size: 32px; }
+	.event-types-hero h2 { font-size: 32px; }
+	.event-type-band .type { grid-template-columns: 1fr; gap: 24px; }
+	.media-page .media-list { grid-template-columns: 1fr; }
+	.about-member { grid-template-columns: 1fr; gap: 20px; }
+	.contact-layout { grid-template-columns: 1fr; gap: 40px; }
+	.contact-name { grid-template-columns: 1fr; }
+}
